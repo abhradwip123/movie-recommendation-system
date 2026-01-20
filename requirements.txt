@@ -1,4 +1,7 @@
 numpy
 pandas
+pickle
+ast
 scikit-learn
 nltk
+pycharm
